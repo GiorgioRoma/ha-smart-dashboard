@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Smart Dashboard",
+        "description": "Discover your home automatically. Device controls are disabled by default."
+      }
+    },
+    "abort": {
+      "already_configured": "Already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Dashboard options",
+        "data": {
+          "auto_refresh": "Refresh inventory automatically",
+          "battery_threshold": "Low battery threshold (%)"
+        }
+      }
+    }
+  }
+}
